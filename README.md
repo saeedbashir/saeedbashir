@@ -8,9 +8,9 @@ from Objective-C through to Swift and SwiftUI. On the side I build and run my ow
 
 🌐 **[saeedbashir.github.io](https://saeedbashir.github.io/)** · [LinkedIn](https://www.linkedin.com/in/saeedbashir/)
 
-#### Now
+#### Recently
 
-- Building **[Quill Meetings](https://www.quillmeetings.com)** in React Native: AI meeting notes with on-device Whisper transcription and LLM analysis.
+- Built **[Quill Meetings](https://www.quillmeetings.com)** in React Native (Mar–Nov 2026): AI meeting notes with on-device Whisper transcription and LLM analysis.
 - <a href="https://www.credly.com/badges/93cc6490-7f2b-4647-8882-9f5afe8aac34"><img src="assets/ccaf-badge.png" width="20" align="top" alt=""></a> **[Claude Certified Architect – Foundations](https://www.credly.com/badges/93cc6490-7f2b-4647-8882-9f5afe8aac34)**, Anthropic, Dec 2026.
 
 #### Open source
